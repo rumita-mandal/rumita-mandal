@@ -58,16 +58,6 @@ class Rumita:
 
 </div>
 
-<div align="center">
-
-[![CausalRiskNet](https://github-readme-stats.vercel.app/api/pin/?username=rumita-mandal&repo=CausalRiskNet&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff)](https://github.com/rumita-mandal/CausalRiskNet)
-[![FlywheelAI](https://github-readme-stats.vercel.app/api/pin/?username=rumita-mandal&repo=FlywheelAI-a-self-improving-agentic-RAG-platform&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff)](https://github.com/rumita-mandal/FlywheelAI-a-self-improving-agentic-RAG-platform)
-
-[![Verity](https://github-readme-stats.vercel.app/api/pin/?username=rumita-mandal&repo=Verity_Fake_News_Detector&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff)](https://github.com/rumita-mandal/Verity_Fake_News_Detector)
-[![nanibot](https://github-readme-stats.vercel.app/api/pin/?username=rumita-mandal&repo=nanibot&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff)](https://github.com/rumita-mandal/nanibot)
-
-</div>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## ⚡ &nbsp;Tech arsenal
@@ -76,7 +66,9 @@ class Rumita:
 
 **🤖 AI / Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,pandas,numpy,opencv&perline=7" alt="AI stack" />
+<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,opencv&perline=5" alt="AI stack" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
 
 **⚙️ Backend**
 
@@ -94,8 +86,10 @@ class Rumita:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rumita-mandal&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00ff9c&icon_color=00ff9c&include_all_commits=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rumita-mandal&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00ff9c" alt="Top languages" />
+![Repos](https://img.shields.io/badge/Public_Repos-24-00ff9c?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0c29)
+![Stars](https://img.shields.io/github/stars/rumita-mandal?style=for-the-badge&color=00ff9c&labelColor=0f0c29&logo=github)
+![Followers](https://img.shields.io/github/followers/rumita-mandal?style=for-the-badge&color=00ff9c&labelColor=0f0c29&logo=github)
+![Top language](https://img.shields.io/github/languages/top/rumita-mandal/CausalRiskNet?style=for-the-badge&color=00ff9c&labelColor=0f0c29&label=Main+language)
 
 <br/>
 
